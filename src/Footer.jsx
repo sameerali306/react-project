@@ -9,25 +9,25 @@ function Footer() {
             <div className='flex justify-evenly text-white w-300 mt-5' >
                 <select value={open} onChange={(e) => setopen(e.target.value)} className='bg-black'>
                        <option value="option1">Pakistan|English</option>
-                       <option value="" className='text-white'>
+                       <option value="option2" className='text-white'>
                         <h2>Austerlia|Hindi</h2>
                         
                        </option>
-                       <option value="" className='text-white'>
+                       <option value="option3" className='text-white'>
                         <h2>India|Hindi</h2>
                        
                        </option>
-                       <option value="">
+                       <option value="option4">
                         <h2>South Aferica|English</h2>
                        
                        </option>
                        
-                       <option value="">
+                       <option value="option5">
                         <h2>America|English</h2>
                        
                        </option>
                        
-                       <option value="">
+                       <option value="option6">
                         <h2>Iran|irani</h2>
                        
                        </option>
