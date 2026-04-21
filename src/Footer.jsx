@@ -1,18 +1,36 @@
 import React, { useState } from 'react'
 
 function Footer() {
-    const[open,setopen]=useState(false)
+    const[open,setopen]=useState("")
     return (
         <>
         <div className='bg-black p-20 flex '>
             <i className="fa-brands fa-shopify text-white  text-6xl"></i>
             <div className='flex justify-evenly text-white w-300 mt-5' >
-                <select name="" id="">
-                <option value="country"><p className='text-white '><i class="fa-solid fa-circle text-xs"
-                onClick={()=>setopen(!open)}></i> 
-                pakistan|English</p></option>
-                
-                
+                <select value={open} onChange={(e) => setopen(e.target.value)} className='bg-black'>
+                       <option value="option1">Pakistan|English</option>
+                       <option value="" className='text-white'>
+                        <h2>Austerlia|Hindi</h2>
+                        
+                       </option>
+                       <option value="" className='text-white'>
+                        <h2>India|Hindi</h2>
+                       
+                       </option>
+                       <option value="">
+                        <h2>South Aferica|English</h2>
+                       
+                       </option>
+                       
+                       <option value="">
+                        <h2>America|English</h2>
+                       
+                       </option>
+                       
+                       <option value="">
+                        <h2>Iran|irani</h2>
+                       
+                       </option>
                 </select>
                 <p className='text-gray-400'>Term of Service</p>
                 <p className='text-gray-400'>Sitemap</p>
