@@ -1,0 +1,29 @@
+.calculator{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.container{
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-row: 1fr 1fr 1fr 1fr;
+    width: 50vh;
+    height: 50vh;
+    gap: 16px;
+}
+.cell{
+    background-color: seagreen;
+    font-weight: bold;
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+input{
+    width: 280px;
+    height: 40px;
+    font-size: 20px;
+    padding-left: 5px;
+}
